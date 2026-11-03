@@ -1,3 +1,7 @@
+# No Longer Maintained.
+
+This theme is no longer maintained or supported and use is not recommended. Please use the [UW WordPress Theme](https://github.com/uweb/uw_wp_theme) instead for a secure, accessible alternative.
+
 
 # UW 2014 Theme
 
